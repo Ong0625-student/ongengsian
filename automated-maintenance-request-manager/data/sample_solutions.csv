@@ -1,0 +1,9 @@
+issue_category,problem_description,solution_steps,estimated_cost,estimated_time,difficulty_level
+Plumbing,Leaking sink trap,Turn off water; remove trap; replace washer; reassemble.,80,1 hour,Easy
+Electrical,Light switch not working,Turn off breaker; test switch; replace with new switch.,60,45 minutes,Easy
+HVAC,Aircon not cooling,Check filter; clean coils; verify refrigerant; inspect fan.,200,2 hours,Medium
+Cleaning,Mold in bathroom,Apply mold remover; scrub; improve ventilation.,50,1 hour,Easy
+General,Door lock jammed,Lubricate cylinder; align strike plate; replace lockset if needed.,90,1 hour,Easy
+Plumbing,Toilet keeps running,Adjust float; replace flapper; check fill valve.,70,45 minutes,Easy
+Electrical,Power outlet sparks,Shut power; replace outlet; check wiring integrity.,120,1.5 hours,Medium
+HVAC,Noisy AC unit,Tighten screws; check fan balance; replace worn bearings.,180,2 hours,Medium
